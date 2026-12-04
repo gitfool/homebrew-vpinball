@@ -2,11 +2,11 @@ cask "rom2altsound" do
   os macos: "macos", linux: "linux"
   ext = on_system_conditional macos: "tar.gz", linux: "tar.gz"
 
-  version "0.8.0"
-  sha256 arm:          "61a7b76ee071924d065f06972437b44ab818354e85348e27fa607d22cffeb0d5",
-         intel:        "befed6008fc5fb8a7d3028cdd8ba9ef9ce3500497d019adac82be55bcd1efc73",
-         arm64_linux:  "056519c884307e2ef1e4fa24543ee8ed3e3fc593bc10a1cf8d55723a64679b1f",
-         x86_64_linux: "3bbf38c10791bfc3e90a96cfb1677096b0948d145b74838c81363b47d086b680"
+  version "0.9.0"
+  sha256 arm:          "c5175b0fd6955497ba50261095f1c18151808d78a8c09902114fe0be8e972550",
+         intel:        "e2f01755d3a7f8a587a2abdef91438ef5f74d277d231364081113c641c3c61dc",
+         arm64_linux:  "1c0ccda521d42c737f25c6cb88dd2a1c3123f943736dd4611f9dfafeb6a58f73",
+         x86_64_linux: "b4ca75e0a560c5bc040a5f686c82995427680c8506fbb3d245a89237a98dc2c5"
 
   on_macos do
     arch arm: "arm64", intel: "x86_64"
