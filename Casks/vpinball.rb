@@ -3,10 +3,10 @@ cask "vpinball" do
   os macos: "macos", linux: "linux"
   ext = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "10.9.0-7267-6a54969e2"
-  sha256 arm:          "29f64678cfa13486e95b033a50ac2b27ad021c0c9c9cb1254236479bfe8e0138",
-         intel:        "6ea5f472f4b9e19869541c612d29e8e98b4a9221c2c1a9583a75334d30dbdc73",
-         x86_64_linux: "57050bc7e242908df530b9e4dd6f6f48730f2490226e75c2b1e3ee9aa25d9ceb"
+  version "10.9.0-7328-01908a0fb"
+  sha256 arm:          "3e0a2f40661d6a1a101dac3a0680c32d243b1eccdec1312d310ee1419e2bdffb",
+         intel:        "534d631105f58008b6be729bf83d8b173b4676d309dbaeaec42054d00386edf5",
+         x86_64_linux: "d584b3e4c68a1c82569896f43110e4e726ff81ee4a03bc9592861160be8a0b22"
 
   on_macos do
     depends_on macos: :sonoma
@@ -24,9 +24,9 @@ cask "vpinball" do
     binary "VPinballX_BGFX"
   end
 
-  url "https://github.com/vpinball/vpinball/releases/download/v#{version}/VPinballX_BGFX-#{version}-#{os}-#{arch}-Release.#{ext}"
-  name "VPinballX BGFX"
-  desc "Visual Pinball BGFX"
+  url "https://github.com/vpinball/vpinball/releases/download/v#{version}/VPinballX-#{version}-#{os}-#{arch}-Release.#{ext}"
+  name "VPinballX"
+  desc "Visual Pinball"
   homepage "https://github.com/vpinball/vpinball"
 
   livecheck do

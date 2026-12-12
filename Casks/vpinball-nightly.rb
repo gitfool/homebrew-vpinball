@@ -2,13 +2,13 @@ cask "vpinball-nightly" do
   arch arm: "arm64", intel: "x64"
   os macos: "macos", linux: "linux"
   ext = on_system_conditional macos: "dmg", linux: "tar.gz"
-  artifact_id = on_system_conditional macos: on_arch_conditional(arm: "16593239248", intel: "16593371869"),
-                                      linux: "16593661237"
+  artifact_id = on_system_conditional macos: on_arch_conditional(arm: "16621688683", intel: "16622511241"),
+                                      linux: "16622476104"
 
-  version "10.9.0-7321-232ad83cf"
-  sha256 arm:          "de241070eb95753dc84ca563aed8985f8d7723c1c86e75f8ae6ee79df9d60a48",
-         intel:        "4f736e28f8bfc88cebd04f2ed5e61e59f61ac30023309baf8e3efe87115d937a",
-         x86_64_linux: "ef33e990b83c725d0e49f83ee51dc7614cc60c11df986718b45309ff25940f1c"
+  version "10.9.0-7328-01908a0fb"
+  sha256 arm:          "3e0a2f40661d6a1a101dac3a0680c32d243b1eccdec1312d310ee1419e2bdffb",
+         intel:        "534d631105f58008b6be729bf83d8b173b4676d309dbaeaec42054d00386edf5",
+         x86_64_linux: "d584b3e4c68a1c82569896f43110e4e726ff81ee4a03bc9592861160be8a0b22"
 
   on_macos do
     depends_on macos: :sonoma
@@ -28,15 +28,15 @@ cask "vpinball-nightly" do
 
   url "https://api.github.com/repos/vpinball/vpinball/actions/artifacts/#{artifact_id}/zip",
       header: "Authorization: token #{GitHub::API.credentials}"
-  name "VPinballX BGFX (nightly)"
-  desc "Visual Pinball BGFX (nightly)"
+  name "VPinballX (nightly)"
+  desc "Visual Pinball (nightly)"
   homepage "https://github.com/vpinball/vpinball"
 
   livecheck do
     # Get unfiltered runs; branch/event/status filters intermittently return stale partial results
     url "https://api.github.com/repos/vpinball/vpinball/actions/workflows/vpinball.yml/runs?per_page=10",
         header: ["Authorization: token #{GitHub::API.credentials}", "Accept: application/vnd.github+json"]
-    regex(/^VPinballX_BGFX-(.+?)-#{os}-#{arch}-Release\.#{ext}$/)
+    regex(/^VPinballX-(.+?)-#{os}-#{arch}-Release\.#{ext}$/)
     strategy :json do |json, regex|
       json["workflow_runs"]
         .select { |run| run["head_branch"] == "master" && run["event"] == "push" && run["conclusion"] == "success" }

@@ -24,7 +24,7 @@ brew tap ${TAP}
 # e.g. "10.8.1-5953-5ce3a3660". Artifact ids are taken from that run only.
 #
 # The artifact template uses placeholders: {version}, {arch}, {os}, {ext}
-# e.g. "VPinballX_BGFX-{version}-{os}-{arch}-Release.{ext}"
+# e.g. "VPinballX-{version}-{os}-{arch}-Release.{ext}"
 #
 # The {arch}, {os}, and {ext} values are read from the cask's own stanzas,
 # so they match exactly what the cask interpolates into its URL.
@@ -200,7 +200,7 @@ jq --compact-output '.[]' <<<"$items" | while IFS= read -r item; do
 
     # Special handling for vpinball-nightly: download artifacts via GitHub API
     if [ "$name" == "vpinball-nightly" ]; then
-        if ! bump_vpinball_nightly "$name" "$latest" "vpinball/vpinball" "vpinball.yml" "master" "VPinballX_BGFX-{version}-{os}-{arch}-Release.{ext}"; then
+        if ! bump_vpinball_nightly "$name" "$latest" "vpinball/vpinball" "vpinball.yml" "master" "VPinballX-{version}-{os}-{arch}-Release.{ext}"; then
             echo -e "${RED}${name}: bump_vpinball_nightly failed${RESET}"
         fi
         continue
