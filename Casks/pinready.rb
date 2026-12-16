@@ -2,11 +2,11 @@ cask "pinready" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "0.32.1"
-  sha256 arm:          "5defbf60df950e39db1e0f67c27fa7e42675d6c940e52aee06639d31feef9eb8",
-         intel:        "f9bfb8d4eb1055943c835316752f68e45fb3e00b778f6c2b5cf32484a4b7235d",
-         arm64_linux:  "34affd972766a148497d1a30344e86ce2c63a31c6171474bf44c48689d0b3bb3",
-         x86_64_linux: "4de94f58d2db918c27e302d09cac49f0798acfb5ee4bed612b3abaeb4ccd4131"
+  version "0.32.2"
+  sha256 arm:          "bad27fdd393eb9994c03a99b67c9224f63137280cfbd908fee94fd8494835a88",
+         intel:        "9b67b5272f3178fd2d2188fafa4995ae49fa3a9d97436a1ab9e35dc4404272dd",
+         arm64_linux:  "ec8f8867f0cbb327393207e7bd4dd0306a16374dd9d649330bc08ff1d1820a3f",
+         x86_64_linux: "5717bac9e8300f45b72f7d9ebba25087128d230a25bfc5ee46f53a71d5e20d63"
 
   on_macos do
     postflight_steps do
