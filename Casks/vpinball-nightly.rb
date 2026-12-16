@@ -2,13 +2,13 @@ cask "vpinball-nightly" do
   arch arm: "arm64", intel: "x64"
   os macos: "macos", linux: "linux"
   ext = on_system_conditional macos: "dmg", linux: "tar.gz"
-  artifact_id = on_system_conditional macos: on_arch_conditional(arm: "16838800167", intel: "16837064465"),
-                                      linux: "16838755034"
+  artifact_id = on_system_conditional macos: on_arch_conditional(arm: "16964392204", intel: "16963293833"),
+                                      linux: "16964822322"
 
-  version "10.9.0-7339-ccd2a43ac"
-  sha256 arm:          "f340bd131c1246752ad420edcc209e40e4bc5a84f3197efcfa222e95113c7909",
-         intel:        "86b5a2486a232cebd3c0911e89a7da631aa67c74e65e277f7b310f9669afef03",
-         x86_64_linux: "4a69cbf7773b7ce9ef9780a6db64ee68e8b0b4b90e8cf01a7d6cf313cd3e146a"
+  version "10.9.0-7348-df2747c88"
+  sha256 arm:          "5d532e92edb715258d4f66b588f34ed625bc867707d9426ba636e956a9a554e3",
+         intel:        "61df5c4d637907714e5770b456387c9c4b47774dee2f841b0d9b25a9a2301992",
+         x86_64_linux: "f0a48a820258eda46bc05a7a0de515da14e095acae049c9fc0042fe7acf9353f"
 
   on_macos do
     depends_on macos: :sonoma
