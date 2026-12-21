@@ -2,10 +2,10 @@ cask "vpinfe" do
   arch arm: "arm64", intel: "x64"
   os macos: "macos", linux: "linux"
 
-  version "3.0.0"
-  sha256 arm:          "50a5c8bcdb2d3eb60963f5bbac12d9f45cd71d7de8a11face0e75208801a978d",
-         arm64_linux:  "e4f05115f90dc6a7a3cd6c8d21526ceceb5f3f761d6cd60ae401c3367208eb97",
-         x86_64_linux: "bed30b0c8fe0aae1f5a269f5b9e24650fbd5351647c0ee44a26f711807f7cafd"
+  version "3.1.0"
+  sha256 arm:          "8f8609e94d568f0f29c497c10e0353e89e78a3669dec3818fa2083435a1ed2ca",
+         arm64_linux:  "4c2a925bb0fd99a9e70eabec15b6ff804c233a1c18aadf3a09c4260af930710e",
+         x86_64_linux: "eb68f931adbbbf0941d9380275c594745760a6f7530404d4689c83d4d579874c"
 
   on_macos do
     depends_on arch: :arm64
