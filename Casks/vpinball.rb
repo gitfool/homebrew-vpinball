@@ -3,10 +3,10 @@ cask "vpinball" do
   os macos: "macos", linux: "linux"
   ext = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "10.9.0-7468-24fe1d6c7"
-  sha256 arm:          "f7ffe87cf45bf319bfefeb49e38c469441722162f5d6b92971a508fbb9a328c7",
-         intel:        "f95f52ebb84eb6c23f4a8e65a18a4ae76204a3c2bc68d8ffc4bb8c15725e49ff",
-         x86_64_linux: "814c102a315a7cca076ff584caf4173081b6ccffdc91d6c4c0a1cb26092b64a0"
+  version "10.9.0-7477-001ea6b4f"
+  sha256 arm:          "1f07e977d7bd1bb8a217a3ff7877345de8cd1f6c3b62a528b28a0a65c194eea3",
+         intel:        "87fc92295c3f00c4efc279a0c3a2ab20d0a9bc24cf4ba1db322e10d6e4d34eb0",
+         x86_64_linux: "fc81aa94695afdc2c3982b4d5a0a0cbbee84c58afab8385c204c911da037b5a2"
 
   on_macos do
     depends_on macos: :sonoma
