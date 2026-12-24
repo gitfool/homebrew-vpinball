@@ -2,11 +2,11 @@ cask "vpxtool" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "0.40.6"
-  sha256 arm:          "81cf273f3f5e744fcb926d244d93982b8194e1cb91a395bccb5d048430ff39d7",
-         intel:        "96460ed62a4c63269246880378e9148765e6c1e5c2a2be687981ee0b8c753233",
-         arm64_linux:  "43b6b27c3434840cab2999d60c7e5400b6e32ad563d6c7cc8e933a944a46e0b0",
-         x86_64_linux: "0004ebf6b2a1b3af59153374fc4e01626b926e729dc7fe27b0b9333ea76cc85c"
+  version "0.40.7"
+  sha256 arm:          "b30dad71e36612e566d3798eeb70d759e2fa083131c261b2d509ab2d7c57dd91",
+         intel:        "1132d94a5425b3c0086b9cd8c582bd691e6c467d3e5d69da1cd669b4c724bba5",
+         arm64_linux:  "fde6e79a6e46e27bf452c8c6ebff5b44dee4a162b910145e43bc72b673e77d02",
+         x86_64_linux: "27e555290a54aabb069208168bb61c3d2186ee8d50a0c7a38d90a5d518d7e5f6"
 
   on_macos do
     postflight_steps do
