@@ -2,11 +2,11 @@ cask "rom2altsound" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "0.10.0"
-  sha256 arm:          "2305e3d2a23fbcdfcc9bf3c4707160b5466e5a2f0866f5b753144a9ff57e03ee",
-         intel:        "76ea3b4ae434dea128e622f26d89c16e90f0ceaf467e8b7874df840ceaec7069",
-         arm64_linux:  "359e7f85736eaf67166f6c43702d8fad7d5dbfd462e6c00c8f8bc5ee1949b4ae",
-         x86_64_linux: "a3ff4033f2e70a76b951df250b200bf3ed40d162d2adbbdfcdb5ddababbe0468"
+  version "0.10.1"
+  sha256 arm:          "d143f1e9bfe5212627b32ecd74be7f565b6923613c856484665b5d4f36f8928a",
+         intel:        "54d5c6571bf5e6559084882faab3b63d2238a7bda2ec3f7fc6bbfa6481a1247e",
+         arm64_linux:  "78f3f1c6372bba6bc3c1c9e48b98eebf9ed7867fa1b98d46672257508a256cae",
+         x86_64_linux: "249357bebf927da142bb48edf861ea238b581e3f66a9bf7506960bc8f51addf0"
 
   on_macos do
     postflight_steps do
