@@ -1,7 +1,6 @@
 cask "rom2altsound-gui" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "macos", linux: "linux"
-  ext = on_system_conditional macos: "zip", linux: "tar.gz"
 
   version "0.10.1"
   sha256 arm:          "e27434a9b9016855024235d07cec46421bb8ba16c79ccbb0139c15853dd76709",
@@ -21,7 +20,7 @@ cask "rom2altsound-gui" do
     binary "rom2altsound-gui"
   end
 
-  url "https://github.com/Le-Syl21/rom2altsound/releases/download/v#{version}/rom2altsound-gui-#{os}-#{arch}.#{ext}"
+  url "https://github.com/Le-Syl21/rom2altsound/releases/download/v#{version}/rom2altsound-gui-#{os}-#{arch}.tar.gz"
   name "rom2altsound GUI"
   desc "Extract every sound of a PinMAME ROM for AltSound (GUI)"
   homepage "https://github.com/Le-Syl21/rom2altsound"
