@@ -2,11 +2,11 @@ cask "rom2altsound-gui" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "0.10.1"
-  sha256 arm:          "e27434a9b9016855024235d07cec46421bb8ba16c79ccbb0139c15853dd76709",
-         intel:        "e5a400a49e6973f8269ab78f4e25fd62ad2ed0dd1ec0fa186d9d0d3e6ae73f66",
-         arm64_linux:  "14ae0cad50dab9f5e33bfa926fcf1b8a59bde442eba9255e4b64d4814377e074",
-         x86_64_linux: "7c308c40b878d2573526f82bd5df300585e4573aa5ba5415362ff1fa591d2c1f"
+  version "0.10.2"
+  sha256 arm:          "31872f9d47a5b3dcc5963b6990b44f1fa484a08f5e6c1c4aef032d5558d49e9c",
+         intel:        "5910f8a6abcfe592656ae4d20a4d675dcfb2256e644baa0929864b0c5c20d1cd",
+         arm64_linux:  "cbc815855ccb0ae98599e5aaace863139695804f8658b7c994ce2c919b958746",
+         x86_64_linux: "e7eba9e84b8d035638e1aac11f2f2f0fe15599c0f87afd4788cd75779b332bba"
 
   on_macos do
     app "rom2altsound.app"
