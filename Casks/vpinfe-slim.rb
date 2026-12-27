@@ -22,10 +22,10 @@ cask "vpinfe-slim" do
     binary "vpinfe/vpinfe"
   end
 
-  url "https://github.com/superhac/vpinfe/releases/download/v#{version}/vpinfe-v#{version}-#{os}-#{arch}-slim.zip"
+  url "https://github.com/vpinfe/vpinfe/releases/download/v#{version}/vpinfe-v#{version}-#{os}-#{arch}-slim.zip"
   name "VPinFE (slim)"
   desc "A vpinball frontend for Linux, Mac, and Windows (slim)"
-  homepage "https://github.com/superhac/vpinfe"
+  homepage "https://github.com/vpinfe/vpinfe"
 
   livecheck do
     url :url
